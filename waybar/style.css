@@ -1,0 +1,111 @@
+* {
+  font-family: Iosevka;
+  font-size: 13pt;
+  color: white;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  text-shadow: none;
+  transition-duration: 0s;
+}
+
+window#waybar {
+  background: #1b182c;
+  opacity: 0.92;
+}
+
+/* Workspaces */
+
+#workspaces {
+  background: #962a54;
+  color: white;
+  font-weight: bold;
+  border-radius: 0 1rem 1rem 0;
+  padding: 0 0.4rem;
+}
+
+#workspaces button {
+  background: transparent;
+  padding: 0 0.8rem;
+  margin: 0.25rem 0.15rem;
+  border-radius: 0.7rem;
+}
+
+#workspaces button.focused {
+  background: #7a2043;
+}
+
+#workspaces button:hover {
+  background: #b33767;
+}
+
+/* Aplicaciones */
+
+#taskbar {
+  padding: 0 0.4rem;
+}
+
+#taskbar button {
+  background: transparent;
+  padding: 0 0.6rem;
+  margin: 0.15rem;
+  border-radius: 0.6rem;
+}
+
+#taskbar button:hover {
+  background: #302b4a;
+}
+
+/* Ocultar aplicación enfocada */
+#taskbar button.active {
+  opacity: 0;
+  min-width: 0;
+  padding: 0;
+  margin: 0;
+}
+
+/* Ventana enfocada */
+
+#window {
+  padding: 0 1rem;
+  font-weight: bold;
+}
+
+/* Batería / red / Bluetooth */
+
+#battery,
+#network,
+#bluetooth {
+  padding: 0 0.8rem;
+  margin: 0 0.15rem;
+}
+
+#battery.warning {
+  color: #f9c74f;
+}
+
+#battery.critical {
+  color: #f94144;
+}
+
+#network.disconnected {
+  color: #f94144;
+}
+
+#bluetooth.disabled {
+  color: #777;
+}
+
+/* Apagar */
+
+#custom-power {
+  padding: 0 1rem;
+  margin-left: 0.4rem;
+  font-size: 17pt;
+  color: #f94144;
+}
+
+#custom-power:hover {
+  background: #962a54;
+  color: white;
+}

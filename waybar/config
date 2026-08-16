@@ -1,0 +1,87 @@
+{
+    "position": "top",
+    "height": 40,
+
+    "modules-left": [
+        "sway/workspaces"
+    ],
+
+    "modules-center": [
+        "wlr/taskbar",
+        "sway/window"
+    ],
+
+    "modules-right": [
+        "battery",
+        "network",
+        "bluetooth",
+        "custom/power"
+    ],
+
+    "sway/workspaces": {
+        "format": "{name}",
+        "disable-scroll": true,
+        "all-outputs": false
+    },
+
+    "wlr/taskbar": {
+        "format": "{icon}",
+        "icon-size": 22,
+        "tooltip-format": "{title}",
+        "on-click": "activate",
+        "on-click-middle": "close",
+        "all-outputs": false,
+        "active-first": true
+    },
+
+    "sway/window": {
+        "format": "{}",
+        "max-length": 60,
+        "tooltip": false
+    },
+
+    "battery": {
+        "format": "{capacity}% {icon}",
+        "format-charging": "{capacity}% 󰂄",
+        "format-full": "{capacity}% 󰁹",
+        "format-icons": [
+            "󰁺",
+            "󰁻",
+            "󰁼",
+            "󰁽",
+            "󰁾",
+            "󰁿",
+            "󰂀",
+            "󰂁",
+            "󰂂",
+            "󰁹"
+        ],
+        "states": {
+            "warning": 30,
+            "critical": 15
+        }
+    },
+
+    "network": {
+        "format-wifi": "{signalStrength}% ",
+        "format-ethernet": "󰈀",
+        "format-disconnected": "󰖪",
+        "tooltip-format": "{essid}\nSeñal: {signalStrength}%",
+        "on-click": "nm-connection-editor"
+    },
+
+    "bluetooth": {
+        "format": "",
+        "format-disabled": "󰂲",
+        "format-connected": "",
+        "tooltip-format": "{status}\n{num_connections} dispositivos",
+        "on-click": "blueman-manager"
+    },
+
+    "custom/power": {
+        "format": "⏻",
+        "tooltip": true,
+        "tooltip-format": "Apagar",
+        "on-click": "systemctl poweroff"
+    }
+}
