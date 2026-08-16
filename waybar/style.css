@@ -10,7 +10,7 @@
 }
 
 window#waybar {
-  background: #1b182c;
+  background-color: transparent;
   opacity: 0.92;
 }
 
