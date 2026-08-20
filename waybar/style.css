@@ -1,7 +1,7 @@
 * {
   font-family: Iosevka;
   font-size: 13pt;
-  color: white;
+  color: #ffffff;
   border: none;
   border-radius: 0;
   box-shadow: none;
@@ -10,33 +10,32 @@
 }
 
 window#waybar {
-  background-color: transparent;
-  opacity: 0.92;
+  background: rgba(0, 0, 0, 0.65);
 }
 
 /* Workspaces */
 
 #workspaces {
-  background: #962a54;
-  color: white;
+  background: transparent;
+  color: #ffffff;
   font-weight: bold;
-  border-radius: 0 1rem 1rem 0;
   padding: 0 0.4rem;
 }
 
 #workspaces button {
   background: transparent;
+  color: #ffffff;
   padding: 0 0.8rem;
   margin: 0.25rem 0.15rem;
   border-radius: 0.7rem;
 }
 
 #workspaces button.focused {
-  background: #7a2043;
+  background: rgba(255, 255, 255, 0.12);
 }
 
 #workspaces button:hover {
-  background: #b33767;
+  background: rgba(255, 255, 255, 0.08);
 }
 
 /* Aplicaciones */
@@ -47,16 +46,18 @@ window#waybar {
 
 #taskbar button {
   background: transparent;
+  color: #ffffff;
   padding: 0 0.6rem;
   margin: 0.15rem;
   border-radius: 0.6rem;
 }
 
 #taskbar button:hover {
-  background: #302b4a;
+  background: rgba(255, 255, 255, 0.08);
 }
 
 /* Ocultar aplicación enfocada */
+
 #taskbar button.active {
   opacity: 0;
   min-width: 0;
@@ -68,44 +69,50 @@ window#waybar {
 
 #window {
   padding: 0 1rem;
+  color: #ffffff;
   font-weight: bold;
 }
 
-/* Batería / red / Bluetooth */
+/* Batería / red / Bluetooth / audio */
 
 #battery,
 #network,
-#bluetooth {
+#bluetooth,
+#pulseaudio {
+  background: transparent;
+  color: #ffffff;
   padding: 0 0.8rem;
   margin: 0 0.15rem;
 }
 
-#battery.warning {
-  color: #f9c74f;
+#battery.warning,
+#battery.critical,
+#network.disconnected,
+#bluetooth.disabled,
+#pulseaudio.muted {
+  color: #ffffff;
 }
 
-#battery.critical {
-  color: #f94144;
-}
+/* Hover */
 
-#network.disconnected {
-  color: #f94144;
-}
-
-#bluetooth.disabled {
-  color: #777;
+#battery:hover,
+#network:hover,
+#bluetooth:hover,
+#pulseaudio:hover {
+  background: rgba(255, 255, 255, 0.08);
 }
 
 /* Apagar */
 
 #custom-power {
+  background: transparent;
+  color: #ffffff;
   padding: 0 1rem;
   margin-left: 0.4rem;
   font-size: 17pt;
-  color: #f94144;
 }
 
 #custom-power:hover {
-  background: #962a54;
-  color: white;
+  background: rgba(255, 255, 255, 0.10);
+  color: #ffffff;
 }

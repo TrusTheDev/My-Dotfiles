@@ -1,4 +1,9 @@
-firefox/
-dconf/
-pulse/
-go/
+*
+!btop/
+!dashboard-dotfiles/
+!kitty/
+!rofi/
+!sway/
+!swaylock/
+!waybar/
+!wlogout/

@@ -75,7 +75,7 @@ input "type:pointer" {
 }
 
 input "type:keyboard" {
-   xkb_layout "us,latam"
+   xkb_layout "latam,us"
    xkb_options "grp:ctrl_space_toggle"
 }
 
@@ -267,5 +267,12 @@ bar {
     swaybar_command waybar
 }
 
+# background
 
+# background
+output * bg "$HOME/Imagenes/backgrounds/xenoblade.jpg" fill
+
+workspace 9 
 include /etc/sway/config.d/*
+include ~/.config/dashboard-dotfiles/dashboard.conf
+exec --no-startup-id ~/.config/dashboard-dotfiles/dashboard.sh
