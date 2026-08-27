@@ -17,11 +17,8 @@ exec_always autotiling
 
 # Command to add gaps (swaymsg gaps inner current set 10)
 
-gaps inner 10
 animation_duration_ms 250
 blur enable
-
-corner_radius 10
 
 #Cursor
 seat * xcursor_theme Skyrim-by-ru5tyshark-cursors 32

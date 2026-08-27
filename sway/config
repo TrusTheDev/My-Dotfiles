@@ -15,8 +15,7 @@ exec_always autotiling
 
 # Command to add gaps (swaymsg gaps inner current set 10)
 
-gaps inner 5px
-gaps outer 1px
+gaps outer 0
 
 # Border
 default_border pixel 3
@@ -266,8 +265,6 @@ bindsym $mod+alt+r mode "resize"
 bar {
     swaybar_command waybar
 }
-
-# background
 
 # background
 output * bg "$HOME/Imagenes/backgrounds/xenoblade.jpg" fill
