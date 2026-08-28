@@ -14,11 +14,8 @@ exec_always autotiling
 #Command to install autotiling (sudo dnf install python3-pip, pip install autotiling)
 
 # Command to add gaps (swaymsg gaps inner current set 10)
-
-gaps outer 0
-
 # Border
-default_border pixel 3
+default_border pixel 1
 corner_radius 5
 #Cursor
 seat * xcursor_theme Skyrim-by-ru5tyshark-cursors 32
