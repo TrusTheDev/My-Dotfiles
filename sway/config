@@ -2,8 +2,6 @@
 # Copy this to ~/.config/sway/config and edit it to your liking.
 # Read `man 5 sway` for a complete reference.
 
-include catppuccin-macchiato
-
 #Autostart
 exec flatpak run org.localsend.localsend_app --hidden
 exec_always pactl load-module module-switch-on-connect
@@ -22,7 +20,6 @@ seat * xcursor_theme Skyrim-by-ru5tyshark-cursors 32
 
 #GTK Theme
 exec_always {
-    gsettings set org.gnome.desktop.interface gtk-theme Catppuccin-Dark
     gsettings set org.gnome.desktop.interface cursor-theme 'Skyrim-by-ru5tyshark-cursors'
     gsettings set org.gnome.desktop.interface cursor-size 32
 }
@@ -31,16 +28,6 @@ exec_always {
 for_window [app_id="pavucontrol"] floating enable
 for_window [title="File Operation Progress"] floating enable
 for_window [title="Confirm to replace files"] floating enable
-
-
-#Catppuccin colors
-# target                 title     bg    text   indicator  border
-client.focused           $lavender $base $text  $lavender $lavender
-client.focused_inactive  $overlay0 $base $text  $lavender $overlay0
-client.unfocused         $overlay0 $base $text  $lavender $overlay0
-client.urgent            $peach    $base $peach $overlay0  $peach
-client.placeholder       $overlay0 $base $text  $overlay0  $overlay0
-client.background        $base
 
 ### Variables
 # Logo key. Use Mod1 for Alt.
