@@ -3,7 +3,6 @@
 # Read `man 5 sway` for a complete reference.
 
 #Autostart
-exec flatpak run org.localsend.localsend_app --hidden
 exec_always pactl load-module module-switch-on-connect
 
 #Autotiling
@@ -14,7 +13,10 @@ exec_always autotiling
 # Command to add gaps (swaymsg gaps inner current set 10)
 # Border
 default_border pixel 1
-corner_radius 5
+corner_radius 8
+gaps inner 4
+gaps outer 2
+
 #Cursor
 seat * xcursor_theme Skyrim-by-ru5tyshark-cursors 32
 
