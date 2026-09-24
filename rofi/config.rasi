@@ -10,7 +10,7 @@ configuration {
     display-window: "Windows:";
 }
 
-@theme "tokyo"
+//@theme "tokyo"
 
 * {
     font: "Iosevka Nerd Font 12";
@@ -105,3 +105,5 @@ element-icon {
 element-text {
     text-color: inherit;
 }
+
+@theme "/home/trusty/.local/share/rofi/themes/launchpad.rasi"
