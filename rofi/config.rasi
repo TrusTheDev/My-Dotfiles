@@ -4,6 +4,7 @@ configuration {
     show-icons:true;
     matching: "regex";
     drun-match-fields: "name";
+    drun-display-format: "{name}";
     display-run: "Menu:";
     display-ssh: "SSH:";
     display-drun: "Apps:";
