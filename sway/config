@@ -252,8 +252,19 @@ bar {
     swaybar_command waybar
 }
 
+#wlogout
+bindsym $mod+Escape exec wlogout
+
+
+# Configuración de inactividad y bloqueo automático
+exec swayidle -w \
+    timeout 300 'swaylock -f -c 000000' \
+    timeout 600 'systemctl suspend' \
+    before-sleep 'swaylock -f -c 000000'
+
+
 # background
-output * bg "$HOME/Imagenes/backgrounds/xenoblade.jpg" fill
+exec sh -c 'swaybg -i "$(cat ~/.current_wallpaper)" -m fill'
 
 workspace 9 
 include /etc/sway/config.d/*
