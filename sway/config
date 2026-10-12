@@ -266,7 +266,6 @@ exec swayidle -w \
 # background
 exec sh -c 'swaybg -i "$(cat ~/.current_wallpaper)" -m fill'
 
-workspace 9 
 include /etc/sway/config.d/*
 include ~/.config/dashboard-dotfiles/dashboard.conf
 exec --no-startup-id ~/.config/dashboard-dotfiles/dashboard.sh
