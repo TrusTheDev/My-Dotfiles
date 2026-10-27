@@ -116,3 +116,20 @@ window#waybar {
   background: rgba(255, 255, 255, 0.10);
   color: #ffffff;
 }
+
+#clock,
+#custom-calendar {
+  background: transparent;
+  color: #ffffff;
+  padding: 0 0.6rem;
+  margin: 0 0.15rem;
+}
+
+#clock {
+  font-weight: bold;
+}
+
+#clock:hover,
+#custom-calendar:hover {
+  background: rgba(255, 255, 255, 0.08);
+}

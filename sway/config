@@ -53,6 +53,13 @@ set $menu rofi -show drun -show-icons
 
 
 ### Input configuration
+
+input "type:touchpad" {
+    tap enabled
+    natural_scroll enabled
+    dwt enabled
+}
+
 input "type:pointer" {
     accel_profile "flat"
     pointer_accel 0.0

@@ -15,6 +15,8 @@
 	"network",
         "battery",
         "bluetooth",
+	"clock",
+	"custom/calendar",
         "custom/power"
     ],
 
@@ -63,6 +65,20 @@
             "critical": 15
         }
     },
+
+"clock": {
+    "format": "{:%H:%M}",
+    "tooltip": true,
+    "tooltip-format": "{:%A %d de %B de %Y}"
+},
+
+"custom/calendar": {
+    "format": "󰃭",
+    "tooltip": true,
+    "tooltip-format": "Abrir calendario",
+    "on-click": "yad --calendar --title='Calendario' --width=300 --height=250"
+},
+
 
     "network": {
         "format-wifi": "{signalStrength}% ",
